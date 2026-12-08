@@ -25,7 +25,6 @@ env:
   # on egress/ingress loopback being permitted.
   A2A_HOST: multi-agent-retail-advisor-product-web-app
   MONGODB_DATABASE: multi-agent-retail-advisor
-  LLM_MODEL: claude-sonnet-4-5
   VOYAGE_DOC_MODEL: voyage-4-large
   VOYAGE_QUERY_MODEL: voyage-4-lite
   RERANK_MODEL: rerank-2.5
@@ -34,6 +33,7 @@ envSecrets:
   MONGODB_URI: multi-agent-retail-advisor-secrets
   LLM_API_KEY: multi-agent-retail-advisor-secrets
   LLM_BASE_URL: multi-agent-retail-advisor-secrets
+  LLM_MODEL: multi-agent-retail-advisor-secrets
 
 serviceAccount:
   enabled: true
