@@ -25,12 +25,12 @@ env:
   # on egress/ingress loopback being permitted.
   A2A_HOST: multi-agent-retail-advisor-profile-web-app
   MONGODB_DATABASE: multi-agent-retail-advisor
-  LLM_MODEL: claude-sonnet-4-5
 
 envSecrets:
   MONGODB_URI: multi-agent-retail-advisor-secrets
   LLM_API_KEY: multi-agent-retail-advisor-secrets
   LLM_BASE_URL: multi-agent-retail-advisor-secrets
+  LLM_MODEL: multi-agent-retail-advisor-secrets
 
 serviceAccount:
   enabled: true
